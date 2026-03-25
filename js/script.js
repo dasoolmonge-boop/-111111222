@@ -11,7 +11,7 @@
 
     // URL вашего сервера (ЗДЕСЬ НУЖНО УКАЗЫВАТЬ ВАШ ДОМЕН ВМЕСТО localhost)
     // Например: const API_URL = 'https://ваш-домен.ru/api';
-    const API_URL = 'http://localhost:3000/api';
+    const API_URL = 'https://khaan-dyt.bothost.texh/';
 
     // ВНИМАНИЕ: ID администратора (ADMIN_ID) и BOT_TOKEN теперь хранятся на сервере в файле .env
 
